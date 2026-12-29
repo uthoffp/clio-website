@@ -16,7 +16,7 @@ Clio erhebt, speichert und übermittelt keine personenbezogenen Daten an den Ent
 
 **Diese Website** wird über GitHub Pages bereitgestellt. GitHub kann beim Aufruf technische Daten wie deine IP-Adresse verarbeiten. Mehr dazu in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
-**Verantwortlich:** NAME, ANSCHRIFT, [SUPPORT-EMAIL](mailto:SUPPORT-EMAIL)
+**Verantwortlich:** Philipp Uthoff, An der Strunde 12 51465 Berg. Gladbach, [philipp.uthoff@gmx.de](mailto:philipp.uthoff@gmx.de)
 
 Stand: 29. Dezember 2026
 
@@ -32,6 +32,6 @@ Clio does not collect or store personal data for the developer, or send any to t
 
 **This website** is hosted on GitHub Pages. GitHub may process technical data such as your IP address when you visit. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-**Responsible:** NAME, ANSCHRIFT, [SUPPORT-EMAIL](mailto:SUPPORT-EMAIL)
+**Responsible:** Philipp Uthoff, An der Strunde 12 51465 Berg. Gladbach, [philipp.uthoff@gmx.de](mailto:philipp.uthoff@gmx.de)
 
 Last updated: December 29, 2026
