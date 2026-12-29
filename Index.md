@@ -11,7 +11,7 @@ Clio benötigt macOS 26 oder neuer.
 
 ### Support
 
-Fragen, Fehler oder Wünsche? Schreib an [SUPPORT-EMAIL](mailto:SUPPORT-EMAIL). Bei Fehlern helfen die Versionen von Clio und macOS und eine kurze Beschreibung, wie sich das Problem auslösen lässt.
+Fragen, Fehler oder Wünsche? Schreib an [philipp.uthoff@gmx.de](mailto:philipp.uthoff@gmx.de). Bei Fehlern helfen die Versionen von Clio und macOS und eine kurze Beschreibung, wie sich das Problem auslösen lässt.
 
 [Datenschutzerklärung](privacy.md#deutsch)
 
@@ -23,6 +23,6 @@ Clio requires macOS 26 or later.
 
 ### Support
 
-Questions, bugs or ideas? Write to [SUPPORT-EMAIL](mailto:SUPPORT-EMAIL). For bugs, please include your Clio and macOS versions and a short description of how to reproduce the problem.
+Questions, bugs or ideas? Write to [philipp.uthoff@gmx.de](mailto:philipp.uthoff@gmx.de). For bugs, please include your Clio and macOS versions and a short description of how to reproduce the problem.
 
 [Privacy policy](privacy.md#english)
